@@ -1,0 +1,15 @@
+# Configuration du détecteur de secrets (CI).
+# Exceptions justifiées : ces fichiers ne contiennent AUCUN vrai secret.
+#  - data/users.yaml : empreintes SHA-256 des clés de DÉMO (la clé en clair n'est jamais stockée)
+#  - tests/conftest.py : secrets factices utilisés uniquement par les tests
+#  - assurdoc/settings.py : valeur par défaut « dev-only-change-me », remplacée par .env en production
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Empreintes des comptes de démo et secrets factices de test"
+paths = [
+  '''data/users\.yaml''',
+  '''tests/conftest\.py''',
+  '''assurdoc/settings\.py''',
+]

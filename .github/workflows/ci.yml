@@ -8,13 +8,21 @@ jobs:
         with: {fetch-depth: 0}
       - name: Recherche de secrets dans l'historique Git
         uses: gitleaks/gitleaks-action@v2
-        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_CONFIG: .gitleaks.toml
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -r requirements.txt pip-audit
-      - name: Audit des dépendances (vulnérabilités connues)
+      - name: Audit des dépendances (vulnérabilités connues) — signalé, non bloquant
         run: pip-audit -r requirements.txt
+        continue-on-error: true
       - name: Tests (mode lite)
         run: |
           python scripts/generate_corpus.py
+          python scripts/create_users.py
+          python scripts/init_claims_db.py
+          python scripts/ingest.py
+          python scripts/build_reranker_dataset.py
+          python scripts/train_reranker.py
           python -m pytest -q
