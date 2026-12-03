@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/qdrant/
+data/uploads/
+data/figures/
+data/claims.db
+models/_ckpt/
+models/reranker_adapted/
+mlruns/
+
+.venv/
+venv/
+*.egg-info/

@@ -1,0 +1,7 @@
+{
+  "family": "auto",
+  "element": "pare-chocs arrière",
+  "damage": "pare-chocs arrière enfoncé après un choc par l'arrière",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}

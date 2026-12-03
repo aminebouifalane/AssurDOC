@@ -1,0 +1,7 @@
+{
+  "family": "auto",
+  "element": "pare-brise",
+  "damage": "petit impact de moins de 2 cm sur le pare-brise",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}

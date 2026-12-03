@@ -1,0 +1,387 @@
+[
+  {
+    "doc_id": "CG-AUTO",
+    "title": "Conditions générales Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "CG-AUTO.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-BDG",
+    "title": "Fiche garantie Bris de glace — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-BDG.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-VOL",
+    "title": "Fiche garantie Vol — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-VOL.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-INC",
+    "title": "Fiche garantie Incendie et explosion — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-INC.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-COL",
+    "title": "Fiche garantie Collision — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-COL.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-DTA",
+    "title": "Fiche garantie Dommages tous accidents — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-DTA.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-ASS",
+    "title": "Fiche garantie Assistance — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-ASS.pdf"
+  },
+  {
+    "doc_id": "GAR-AUTO-CAT",
+    "title": "Fiche garantie Événements catastrophiques — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-AUTO-CAT.pdf"
+  },
+  {
+    "doc_id": "PROC-AUTO-DECL",
+    "title": "Procédure de déclaration de sinistre — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "PROC-AUTO-DECL.pdf"
+  },
+  {
+    "doc_id": "PROC-AUTO-EXP",
+    "title": "Expertise et évaluation des dommages — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "PROC-AUTO-EXP.pdf"
+  },
+  {
+    "doc_id": "TAB-AUTO-FRA",
+    "title": "Tableau récapitulatif des franchises — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "TAB-AUTO-FRA.pdf"
+  },
+  {
+    "doc_id": "FAQ-AUTO",
+    "title": "Questions fréquentes — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "FAQ-AUTO.pdf"
+  },
+  {
+    "doc_id": "INT-AUTO-BAR",
+    "title": "Barème interne de main-d'œuvre — Atlas Auto Confort",
+    "version": "2025.1",
+    "family": "auto",
+    "access_groups": [
+      "experts"
+    ],
+    "status": "en_vigueur",
+    "file": "INT-AUTO-BAR.pdf"
+  },
+  {
+    "doc_id": "CG-MOTO",
+    "title": "Conditions générales Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "CG-MOTO.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-BDG",
+    "title": "Fiche garantie Bris de glace — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-BDG.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-VOL",
+    "title": "Fiche garantie Vol — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-VOL.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-INC",
+    "title": "Fiche garantie Incendie et explosion — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-INC.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-COL",
+    "title": "Fiche garantie Collision — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-COL.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-DTA",
+    "title": "Fiche garantie Option Chute+ — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-DTA.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-ASS",
+    "title": "Fiche garantie Assistance — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-ASS.pdf"
+  },
+  {
+    "doc_id": "GAR-MOTO-CAT",
+    "title": "Fiche garantie Événements catastrophiques — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GAR-MOTO-CAT.pdf"
+  },
+  {
+    "doc_id": "PROC-MOTO-DECL",
+    "title": "Procédure de déclaration de sinistre — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "PROC-MOTO-DECL.pdf"
+  },
+  {
+    "doc_id": "PROC-MOTO-EXP",
+    "title": "Expertise et évaluation des dommages — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "PROC-MOTO-EXP.pdf"
+  },
+  {
+    "doc_id": "TAB-MOTO-FRA",
+    "title": "Tableau récapitulatif des franchises — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "TAB-MOTO-FRA.pdf"
+  },
+  {
+    "doc_id": "FAQ-MOTO",
+    "title": "Questions fréquentes — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "FAQ-MOTO.pdf"
+  },
+  {
+    "doc_id": "INT-MOTO-BAR",
+    "title": "Barème interne de main-d'œuvre — Atlas Moto Liberté",
+    "version": "2025.1",
+    "family": "moto",
+    "access_groups": [
+      "experts"
+    ],
+    "status": "en_vigueur",
+    "file": "INT-MOTO-BAR.pdf"
+  },
+  {
+    "doc_id": "GUIDE-CONSTAT",
+    "title": "Guide du constat amiable",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GUIDE-CONSTAT.pdf"
+  },
+  {
+    "doc_id": "BAREME-RESP",
+    "title": "Barème de responsabilité — cas types (démo)",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "BAREME-RESP.pdf"
+  },
+  {
+    "doc_id": "GLOSSAIRE",
+    "title": "Glossaire de l'assurance automobile",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "GLOSSAIRE.pdf"
+  },
+  {
+    "doc_id": "INT-DELEGATIONS",
+    "title": "Délégations de pouvoir des gestionnaires sinistres",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "gestionnaires"
+    ],
+    "status": "en_vigueur",
+    "file": "INT-DELEGATIONS.pdf"
+  },
+  {
+    "doc_id": "INT-FRAUDE",
+    "title": "Indicateurs de suspicion de fraude",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "fraude"
+    ],
+    "status": "en_vigueur",
+    "file": "INT-FRAUDE.pdf"
+  },
+  {
+    "doc_id": "CG-AUTO-2023",
+    "title": "Conditions générales Atlas Auto Confort (version archivée)",
+    "version": "2023.2",
+    "family": "auto",
+    "access_groups": [
+      "public"
+    ],
+    "status": "archive",
+    "file": "CG-AUTO-2023.pdf"
+  },
+  {
+    "doc_id": "NOTE-GARAGE",
+    "title": "Note fournisseur — garage partenaire (démo)",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "gestionnaires"
+    ],
+    "status": "en_vigueur",
+    "file": "NOTE-GARAGE.pdf"
+  },
+  {
+    "doc_id": "PROC-RECLAMATION",
+    "title": "Traitement des réclamations clients",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "PROC-RECLAMATION.pdf"
+  },
+  {
+    "doc_id": "CHARTE-DONNEES",
+    "title": "Charte de protection des données des assurés",
+    "version": "2025.1",
+    "family": "commun",
+    "access_groups": [
+      "public"
+    ],
+    "status": "en_vigueur",
+    "file": "CHARTE-DONNEES.pdf"
+  }
+]

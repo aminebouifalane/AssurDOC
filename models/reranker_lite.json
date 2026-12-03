@@ -1,0 +1,15 @@
+{
+  "name": "adapted-lite-pairwise-v3",
+  "train_pairs": 3182,
+  "val_pairs": 594,
+  "val_pairwise_accuracy": 0.966,
+  "coefficients": {
+    "dense": 14.773,
+    "recouvrement": 5.161,
+    "bigrammes": 2.395,
+    "titre": 9.023,
+    "famille": 1.456,
+    "chiffres": 1.156,
+    "archive": -0.518
+  }
+}

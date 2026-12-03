@@ -1,0 +1,7 @@
+{
+  "family": "auto",
+  "element": "portière",
+  "damage": "portière avant droite rayée et enfoncée",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}

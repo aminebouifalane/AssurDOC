@@ -1,0 +1,97 @@
+# AssurDoc — déploiement de démonstration.
+#   Démarrage lite (sans GPU)  : docker compose up --build
+#   Mode full (modèles réels)  : docker compose --profile full up --build   (puis voir README : ollama pull)
+#   Bot Telegram               : ajouter --profile bot
+#   Suivi MLflow               : ajouter --profile mlops
+# Les secrets viennent du fichier .env (jamais committé). Vérifier les tags d'images avant production.
+x-app: &app
+  build:
+    context: .
+    args:
+      REQS: requirements-full.txt
+  env_file: .env
+  environment: &appenv
+    QDRANT_URL: http://qdrant:6333
+    CLAIMS_DB_URL: postgresql+psycopg://assurdoc:${POSTGRES_PASSWORD}@postgres:5432/assurdoc
+    MINIO_ENDPOINT: minio:9000
+    OLLAMA_URL: http://ollama:11434
+    MLFLOW_TRACKING_URI: http://mlflow:5000
+    MCP_TRANSPORT: stdio
+  restart: unless-stopped
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    volumes: [qdrant_data:/qdrant/storage]
+    ports: ["6333:6333"]
+
+  postgres:
+    image: postgres:16.4-alpine
+    environment:
+      POSTGRES_USER: assurdoc
+      POSTGRES_DB: assurdoc
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes: [pg_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U assurdoc"]
+      interval: 5s
+      retries: 10
+
+  minio:
+    image: minio/minio:RELEASE.2024-10-13T13-34-11Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes: [minio_data:/data]
+    ports: ["9001:9001"]
+
+  api:
+    <<: *app
+    command: sh -c "python scripts/generate_corpus.py && python scripts/init_claims_db.py && python scripts/ingest.py && uvicorn assurdoc.api:app --host 0.0.0.0 --port 8000"
+    ports: ["8000:8000"]
+    depends_on:
+      qdrant: {condition: service_started}
+      postgres: {condition: service_healthy}
+      minio: {condition: service_started}
+
+  web:
+    <<: *app
+    command: streamlit run app/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      <<: *appenv
+      ASSURDOC_API: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]
+
+  bot:
+    <<: *app
+    profiles: [bot]
+    command: python bot/telegram_bot.py
+    environment:
+      <<: *appenv
+      ASSURDOC_API: http://api:8000
+    depends_on: [api]
+
+  ollama:
+    image: ollama/ollama:0.9.0
+    profiles: [full]
+    volumes: [ollama_models:/root/.ollama]
+    ports: ["11434:11434"]
+    # GPU NVIDIA : décommenter
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.17.2
+    profiles: [mlops]
+    command: mlflow server --host 0.0.0.0 --port 5000
+    ports: ["5000:5000"]
+
+volumes:
+  qdrant_data:
+  pg_data:
+  minio_data:
+  ollama_models:

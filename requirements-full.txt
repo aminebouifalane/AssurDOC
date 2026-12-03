@@ -1,0 +1,10 @@
+# Mode full : vrais modèles (BGE-M3, CLIP, CrossEncoder), PostgreSQL, MinIO, MLflow
+-r requirements.txt
+sentence-transformers==6.3.0
+torch==2.15.0
+datasets==5.2.0
+accelerate==1.16.0
+psycopg[binary]==3.3.9
+minio==7.2.20
+mlflow==3.18.0
+pytesseract==0.3.13

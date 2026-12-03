@@ -1,0 +1,55 @@
+# Utilisateurs FICTIFS de démonstration — généré par scripts/create_users.py
+# Seul le hash SHA-256 des clés API est stocké.
+users:
+- user_id: u-gestionnaire
+  name: Gestionnaire Casablanca (démo)
+  api_key_sha256: bc250538c11a59359cdc559464ae5305946b26847ca4d5985eafbd48580dc20a
+  telegram_ids: []
+  groups:
+  - public
+  - gestionnaires
+  permissions:
+  - ask
+  - history
+  - claims:read
+  - claims:create
+  agencies:
+  - CASA
+- user_id: u-expert
+  name: Expert automobile (démo)
+  api_key_sha256: a7ee12fd1d6920ec22615fed013a786d8ab2687186e02dadb3c3fd5f6d0a3683
+  telegram_ids: []
+  groups:
+  - public
+  - experts
+  permissions:
+  - ask
+  - history
+  - claims:read
+  agencies:
+  - CASA
+  - RABAT
+- user_id: u-fraude
+  name: Analyste anti-fraude (démo)
+  api_key_sha256: f268d364df3766a72658cbab97ee6bf3f7d2150c7f8f8623ae4cf8f3bf398521
+  telegram_ids: []
+  groups:
+  - public
+  - gestionnaires
+  - fraude
+  permissions:
+  - ask
+  - history
+  - claims:read
+  agencies:
+  - CASA
+  - RABAT
+- user_id: u-stagiaire
+  name: Stagiaire (démo, lecture publique seulement)
+  api_key_sha256: f044e670acb7cf0c2abd83acc804f98c56a90557d48c6b7f37833308de273500
+  telegram_ids: []
+  groups:
+  - public
+  permissions:
+  - ask
+  agencies: []

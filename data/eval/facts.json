@@ -1,0 +1,474 @@
+[
+  {
+    "fact_id": "auto-bdg_franchise",
+    "family": "auto",
+    "key": "La franchise bris de glace du contrat Atlas Auto Confort",
+    "questions": [
+      "Quelle est la franchise bris de glace pour ma voiture ?",
+      "Combien je paie de franchise si la vitre de ma voiture est cassée (Atlas Auto Confort) ?",
+      "Montant de la franchise bris de glace Atlas Auto Confort"
+    ]
+  },
+  {
+    "fact_id": "auto-bdg_elements",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, la garantie bris de glace couvre",
+    "questions": [
+      "Quels éléments vitrés sont couverts par le bris de glace sur ma voiture ?",
+      "Le bris de glace Atlas Auto Confort couvre quoi exactement ?",
+      "Liste des vitrages pris en charge pour une voiture"
+    ]
+  },
+  {
+    "fact_id": "auto-bdg_exclus",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, sont exclus de la garantie bris de glace",
+    "questions": [
+      "Les rétroviseurs de ma voiture sont-ils couverts par le bris de glace ?",
+      "Qu'est-ce qui est exclu du bris de glace Atlas Auto Confort ?",
+      "Exclusions bris de glace pour une voiture"
+    ]
+  },
+  {
+    "fact_id": "auto-vol_plainte",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, une plainte doit être déposée",
+    "questions": [
+      "Dans quel délai porter plainte après le vol de ma voiture ?",
+      "On m'a volé ma voiture, combien de temps j'ai pour déposer plainte ?",
+      "Délai de dépôt de plainte vol Atlas Auto Confort"
+    ]
+  },
+  {
+    "fact_id": "auto-vol_attente",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, l'indemnisation intervient après un délai d'attente",
+    "questions": [
+      "Combien de temps attendre avant d'être indemnisé pour le vol de ma voiture ?",
+      "Délai d'attente avant indemnisation vol Atlas Auto Confort",
+      "Quand est-ce que je reçois l'argent si ma voiture volée n'est pas retrouvée ?"
+    ]
+  },
+  {
+    "fact_id": "auto-vol_franchise",
+    "family": "auto",
+    "key": "La franchise vol du contrat Atlas Auto Confort",
+    "questions": [
+      "Quelle est la franchise en cas de vol de ma voiture ?",
+      "Franchise vol Atlas Auto Confort",
+      "Combien reste à ma charge si on vole ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "auto-vol_exclusion",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, est exclu de la garantie vol",
+    "questions": [
+      "Dans quel cas le vol de ma voiture n'est pas couvert ?",
+      "Exclusion de la garantie vol Atlas Auto Confort",
+      "Le vol est-il couvert si j'ai fait une erreur en stationnant ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "auto-inc_exclusion",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, est exclu de la garantie incendie",
+    "questions": [
+      "Quand l'incendie de ma voiture n'est-il pas couvert ?",
+      "Exclusion garantie incendie Atlas Auto Confort",
+      "Un incendie lié à une modification est-il pris en charge sur ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "auto-inc_franchise",
+    "family": "auto",
+    "key": "La franchise incendie du contrat Atlas Auto Confort",
+    "questions": [
+      "Franchise incendie pour ma voiture ?",
+      "Combien je paie si ma voiture brûle (Atlas Auto Confort) ?",
+      "Montant franchise incendie Atlas Auto Confort"
+    ]
+  },
+  {
+    "fact_id": "auto-col_plafond",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, la garantie collision est plafonnée",
+    "questions": [
+      "Quel est le plafond de la garantie collision pour ma voiture ?",
+      "Montant maximum remboursé en collision Atlas Auto Confort",
+      "Limite d'indemnisation collision voiture"
+    ]
+  },
+  {
+    "fact_id": "auto-col_franchise",
+    "family": "auto",
+    "key": "La franchise collision du contrat Atlas Auto Confort",
+    "questions": [
+      "Quelle est la franchise collision pour ma voiture ?",
+      "Franchise collision Atlas Auto Confort",
+      "Combien je paie après un accident avec un tiers (voiture) ?"
+    ]
+  },
+  {
+    "fact_id": "auto-dta_franchise",
+    "family": "auto",
+    "key": "La franchise de la garantie Dommages tous accidents du contrat Atlas Auto Confort",
+    "questions": [
+      "Franchise de la garantie Dommages tous accidents pour ma voiture ?",
+      "Combien coûte la franchise Dommages tous accidents ?",
+      "Montant de franchise de la meilleure couverture dommages Atlas Auto Confort"
+    ]
+  },
+  {
+    "fact_id": "auto-ass_remorquage",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, l'assistance prend en charge le dépannage",
+    "questions": [
+      "Jusqu'à quelle distance ma voiture est-elle remorquée ?",
+      "Rayon de remorquage assistance Atlas Auto Confort",
+      "voiture en panne, le remorquage est pris en charge sur combien de km ?"
+    ]
+  },
+  {
+    "fact_id": "auto-ass_remplacement",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort : Un véhicule de remplacement est mis à di",
+    "questions": [
+      "Ai-je droit à un véhicule de remplacement avec Atlas Auto Confort ?",
+      "Véhicule de remplacement pendant l'immobilisation de ma voiture ?",
+      "Mobilité prévue par l'assistance Atlas Auto Confort"
+    ]
+  },
+  {
+    "fact_id": "auto-cat_franchise",
+    "family": "auto",
+    "key": "La franchise événements catastrophiques du contrat Atlas Auto Confort",
+    "questions": [
+      "Franchise en cas d'inondation pour ma voiture ?",
+      "Franchise événements catastrophiques Atlas Auto Confort",
+      "voiture inondée, quelle franchise ?"
+    ]
+  },
+  {
+    "fact_id": "auto-decl_delai_vol",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, le sinistre doit être déclaré dans les 5 jours ouvrés",
+    "questions": [
+      "Délai pour déclarer le vol de ma voiture à l'assurance ?",
+      "Combien de jours pour déclarer un sinistre Atlas Auto Confort ?",
+      "Délai de déclaration de sinistre pour une voiture"
+    ]
+  },
+  {
+    "fact_id": "auto-decl_photos",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, les photos à joindre sont",
+    "questions": [
+      "Quelles photos envoyer pour un sinistre sur ma voiture ?",
+      "Photos obligatoires pour la déclaration Atlas Auto Confort",
+      "Comment photographier ma voiture accidentée pour le dossier ?"
+    ]
+  },
+  {
+    "fact_id": "auto-exp_seuil",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, une expertise est obligatoire",
+    "questions": [
+      "À partir de quel montant une expertise est-elle obligatoire pour ma voiture ?",
+      "Seuil d'expertise Atlas Auto Confort",
+      "Quand faut-il un expert pour ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "auto-exp_delai",
+    "family": "auto",
+    "key": "Pour le contrat Atlas Auto Confort, l'expert est missionné",
+    "questions": [
+      "Dans quel délai l'expert contacte-t-il l'assuré (voiture) ?",
+      "Délai d'intervention de l'expert Atlas Auto Confort",
+      "Combien de temps avant que l'expert passe voir ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "auto-rc_materiel",
+    "family": "auto",
+    "key": "dans la limite de 10 000 000 MAD pour le contrat Atlas Auto Confort",
+    "questions": [
+      "Plafond de la responsabilité civile matérielle pour ma voiture ?",
+      "Limite des dommages matériels aux tiers Atlas Auto Confort",
+      "Jusqu'à combien la RC couvre les dégâts matériels causés avec ma voiture ?"
+    ]
+  },
+  {
+    "fact_id": "moto-bdg_franchise",
+    "family": "moto",
+    "key": "La franchise bris de glace du contrat Atlas Moto Liberté",
+    "questions": [
+      "Quelle est la franchise bris de glace pour ma moto ?",
+      "Combien je paie de franchise si la vitre de ma moto est cassée (Atlas Moto Liberté) ?",
+      "Montant de la franchise bris de glace Atlas Moto Liberté"
+    ]
+  },
+  {
+    "fact_id": "moto-bdg_elements",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, la garantie bris de glace couvre",
+    "questions": [
+      "Quels éléments vitrés sont couverts par le bris de glace sur ma moto ?",
+      "Le bris de glace Atlas Moto Liberté couvre quoi exactement ?",
+      "Liste des vitrages pris en charge pour une moto"
+    ]
+  },
+  {
+    "fact_id": "moto-bdg_exclus",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, sont exclus de la garantie bris de glace",
+    "questions": [
+      "Les rétroviseurs de ma moto sont-ils couverts par le bris de glace ?",
+      "Qu'est-ce qui est exclu du bris de glace Atlas Moto Liberté ?",
+      "Exclusions bris de glace pour une moto"
+    ]
+  },
+  {
+    "fact_id": "moto-vol_plainte",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, une plainte doit être déposée",
+    "questions": [
+      "Dans quel délai porter plainte après le vol de ma moto ?",
+      "On m'a volé ma moto, combien de temps j'ai pour déposer plainte ?",
+      "Délai de dépôt de plainte vol Atlas Moto Liberté"
+    ]
+  },
+  {
+    "fact_id": "moto-vol_attente",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, l'indemnisation intervient après un délai d'attente",
+    "questions": [
+      "Combien de temps attendre avant d'être indemnisé pour le vol de ma moto ?",
+      "Délai d'attente avant indemnisation vol Atlas Moto Liberté",
+      "Quand est-ce que je reçois l'argent si ma moto volée n'est pas retrouvée ?"
+    ]
+  },
+  {
+    "fact_id": "moto-vol_franchise",
+    "family": "moto",
+    "key": "La franchise vol du contrat Atlas Moto Liberté",
+    "questions": [
+      "Quelle est la franchise en cas de vol de ma moto ?",
+      "Franchise vol Atlas Moto Liberté",
+      "Combien reste à ma charge si on vole ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "moto-vol_exclusion",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, est exclu de la garantie vol",
+    "questions": [
+      "Dans quel cas le vol de ma moto n'est pas couvert ?",
+      "Exclusion de la garantie vol Atlas Moto Liberté",
+      "Le vol est-il couvert si j'ai fait une erreur en stationnant ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "moto-inc_exclusion",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, est exclu de la garantie incendie",
+    "questions": [
+      "Quand l'incendie de ma moto n'est-il pas couvert ?",
+      "Exclusion garantie incendie Atlas Moto Liberté",
+      "Un incendie lié à une modification est-il pris en charge sur ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "moto-inc_franchise",
+    "family": "moto",
+    "key": "La franchise incendie du contrat Atlas Moto Liberté",
+    "questions": [
+      "Franchise incendie pour ma moto ?",
+      "Combien je paie si ma moto brûle (Atlas Moto Liberté) ?",
+      "Montant franchise incendie Atlas Moto Liberté"
+    ]
+  },
+  {
+    "fact_id": "moto-col_plafond",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, la garantie collision est plafonnée",
+    "questions": [
+      "Quel est le plafond de la garantie collision pour ma moto ?",
+      "Montant maximum remboursé en collision Atlas Moto Liberté",
+      "Limite d'indemnisation collision moto"
+    ]
+  },
+  {
+    "fact_id": "moto-col_franchise",
+    "family": "moto",
+    "key": "La franchise collision du contrat Atlas Moto Liberté",
+    "questions": [
+      "Quelle est la franchise collision pour ma moto ?",
+      "Franchise collision Atlas Moto Liberté",
+      "Combien je paie après un accident avec un tiers (moto) ?"
+    ]
+  },
+  {
+    "fact_id": "moto-dta_franchise",
+    "family": "moto",
+    "key": "La franchise de la garantie Option Chute+ du contrat Atlas Moto Liberté",
+    "questions": [
+      "Franchise de la garantie Option Chute+ pour ma moto ?",
+      "Combien coûte la franchise Option Chute+ ?",
+      "Montant de franchise de la meilleure couverture dommages Atlas Moto Liberté"
+    ]
+  },
+  {
+    "fact_id": "moto-ass_remorquage",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, l'assistance prend en charge le dépannage",
+    "questions": [
+      "Jusqu'à quelle distance ma moto est-elle remorquée ?",
+      "Rayon de remorquage assistance Atlas Moto Liberté",
+      "moto en panne, le remorquage est pris en charge sur combien de km ?"
+    ]
+  },
+  {
+    "fact_id": "moto-ass_remplacement",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté : Aucun véhicule de remplacement n'est pré",
+    "questions": [
+      "Ai-je droit à un véhicule de remplacement avec Atlas Moto Liberté ?",
+      "Véhicule de remplacement pendant l'immobilisation de ma moto ?",
+      "Mobilité prévue par l'assistance Atlas Moto Liberté"
+    ]
+  },
+  {
+    "fact_id": "moto-cat_franchise",
+    "family": "moto",
+    "key": "La franchise événements catastrophiques du contrat Atlas Moto Liberté",
+    "questions": [
+      "Franchise en cas d'inondation pour ma moto ?",
+      "Franchise événements catastrophiques Atlas Moto Liberté",
+      "moto inondée, quelle franchise ?"
+    ]
+  },
+  {
+    "fact_id": "moto-decl_delai_vol",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, le sinistre doit être déclaré dans les 5 jours ouvrés",
+    "questions": [
+      "Délai pour déclarer le vol de ma moto à l'assurance ?",
+      "Combien de jours pour déclarer un sinistre Atlas Moto Liberté ?",
+      "Délai de déclaration de sinistre pour une moto"
+    ]
+  },
+  {
+    "fact_id": "moto-decl_photos",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, les photos à joindre sont",
+    "questions": [
+      "Quelles photos envoyer pour un sinistre sur ma moto ?",
+      "Photos obligatoires pour la déclaration Atlas Moto Liberté",
+      "Comment photographier ma moto accidentée pour le dossier ?"
+    ]
+  },
+  {
+    "fact_id": "moto-exp_seuil",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, une expertise est obligatoire",
+    "questions": [
+      "À partir de quel montant une expertise est-elle obligatoire pour ma moto ?",
+      "Seuil d'expertise Atlas Moto Liberté",
+      "Quand faut-il un expert pour ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "moto-exp_delai",
+    "family": "moto",
+    "key": "Pour le contrat Atlas Moto Liberté, l'expert est missionné",
+    "questions": [
+      "Dans quel délai l'expert contacte-t-il l'assuré (moto) ?",
+      "Délai d'intervention de l'expert Atlas Moto Liberté",
+      "Combien de temps avant que l'expert passe voir ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "moto-rc_materiel",
+    "family": "moto",
+    "key": "dans la limite de 5 000 000 MAD pour le contrat Atlas Moto Liberté",
+    "questions": [
+      "Plafond de la responsabilité civile matérielle pour ma moto ?",
+      "Limite des dommages matériels aux tiers Atlas Moto Liberté",
+      "Jusqu'à combien la RC couvre les dégâts matériels causés avec ma moto ?"
+    ]
+  },
+  {
+    "fact_id": "commun-constat_signature",
+    "family": "commun",
+    "key": "Aucune modification n'est possible après la signature",
+    "questions": [
+      "Peut-on modifier un constat amiable après l'avoir signé ?",
+      "J'ai signé le constat et je veux corriger une case, c'est possible ?"
+    ]
+  },
+  {
+    "fact_id": "commun-constat_croquis",
+    "family": "commun",
+    "key": "Le croquis de l'accident se dessine dans la case 13",
+    "questions": [
+      "Où dessiner le croquis sur le constat ?",
+      "Dans quelle case faire le schéma de l'accident ?"
+    ]
+  },
+  {
+    "fact_id": "commun-r10",
+    "family": "commun",
+    "key": "Cas type R10",
+    "questions": [
+      "Qui est responsable quand on me rentre dedans par l'arrière ?",
+      "Responsabilité en cas de choc arrière sur la même file ?"
+    ]
+  },
+  {
+    "fact_id": "commun-r20",
+    "family": "commun",
+    "key": "Cas type R20",
+    "questions": [
+      "Qui est responsable si quelqu'un ouvre sa portière et je la percute ?",
+      "Responsabilité ouverture de portière"
+    ]
+  },
+  {
+    "fact_id": "commun-r30",
+    "family": "commun",
+    "key": "Cas type R30",
+    "questions": [
+      "Les deux voitures reculaient, qui est responsable ?",
+      "Responsabilité si deux véhicules font marche arrière"
+    ]
+  },
+  {
+    "fact_id": "commun-reclamation",
+    "family": "commun",
+    "key": "réponse motivée sous 15 jours ouvrés",
+    "questions": [
+      "Dans quel délai l'assureur répond à une réclamation ?",
+      "Combien de temps pour traiter ma réclamation ?"
+    ]
+  },
+  {
+    "fact_id": "commun-conservation",
+    "family": "commun",
+    "key": "conservées 10 ans après la clôture",
+    "questions": [
+      "Combien de temps les données d'un sinistre sont conservées ?",
+      "Durée de conservation des dossiers sinistres"
+    ]
+  },
+  {
+    "fact_id": "commun-valeur_venale",
+    "family": "commun",
+    "key": "Valeur vénale : prix auquel",
+    "questions": [
+      "C'est quoi la valeur vénale ?",
+      "Définition de la valeur vénale"
+    ]
+  }
+]

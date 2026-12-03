@@ -1,0 +1,7 @@
+{
+  "family": "moto",
+  "element": "carénage latéral",
+  "damage": "carénage latéral rayé après une chute sans tiers",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}

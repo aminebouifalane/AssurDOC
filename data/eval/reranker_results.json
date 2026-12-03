@@ -1,0 +1,41 @@
+{
+  "mode": "lite",
+  "results": {
+    "test (moto)": {
+      "n_questions": 60,
+      "none (none)": {
+        "recall@5": 0.9,
+        "ndcg@5": 0.745,
+        "mrr@10": 0.705
+      },
+      "base (base-lite-lexical)": {
+        "recall@5": 0.933,
+        "ndcg@5": 0.881,
+        "mrr@10": 0.872
+      },
+      "adapted (adapted-lite-pairwise-v3)": {
+        "recall@5": 0.983,
+        "ndcg@5": 0.92,
+        "mrr@10": 0.901
+      }
+    },
+    "ensemble": {
+      "n_questions": 136,
+      "none (none)": {
+        "recall@5": 0.956,
+        "ndcg@5": 0.826,
+        "mrr@10": 0.788
+      },
+      "base (base-lite-lexical)": {
+        "recall@5": 0.971,
+        "ndcg@5": 0.893,
+        "mrr@10": 0.871
+      },
+      "adapted (adapted-lite-pairwise-v3)": {
+        "recall@5": 0.993,
+        "ndcg@5": 0.92,
+        "mrr@10": 0.896
+      }
+    }
+  }
+}

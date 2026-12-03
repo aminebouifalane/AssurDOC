@@ -1,0 +1,7 @@
+{
+  "family": "moto",
+  "element": "bulle",
+  "damage": "bulle (saute-vent) fissurée",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}

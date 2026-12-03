@@ -1,0 +1,21 @@
+{
+  "mode": "lite",
+  "index_version": "idx-fde7887f9f",
+  "documents": 35,
+  "passages": 156,
+  "figures": 5,
+  "par_famille": {
+    "auto": 68,
+    "moto": 65,
+    "commun": 28
+  },
+  "par_groupe": {
+    "public": 145,
+    "experts": 6,
+    "gestionnaires": 6,
+    "fraude": 4
+  },
+  "passages_suspects_injection": [
+    "NOTE-GARAGE_p1_c3"
+  ]
+}

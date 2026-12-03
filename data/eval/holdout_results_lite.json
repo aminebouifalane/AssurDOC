@@ -1,0 +1,154 @@
+{
+ "mode": "lite",
+ "fichier": "holdout.json",
+ "n": 24,
+ "correct_et_cite": 8,
+ "taux": 0.333,
+ "passage_pertinent_dans_top5": 12,
+ "details": [
+  {
+   "question": "Mon scooter a été volé hier, sous combien de temps dois-je faire la déclaration ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Est-ce que le toit vitré de la voiture est garanti en bris de glace ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Une bulle de moto juste rayée, c'est remboursé ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "Antivol obligatoire pour la garantie vol de la moto ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Faut-il une alarme qui marche pour être couvert contre le vol de la voiture ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "Après combien de jours de vol non retrouvé la moto est-elle indemnisée ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Un autoradio ajouté a provoqué un feu dans la voiture, l'incendie est-il pris en charge ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Ma moto débridée a pris feu, suis-je couvert ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "J'ai percuté un mur avec ma voiture sans autre véhicule, quelle garantie joue ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "Je suis tombé en moto tout seul à l'arrêt, est-ce couvert ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "La franchise collision s'applique-t-elle si l'autre conducteur est fautif à 100 % (voiture) ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Voiture de prêt pendant les réparations, combien de jours au maximum ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Panne de moto à 40 km du garage, le remorquage est-il payé en entier ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Quelle franchise si un séisme abîme ma voiture ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Réparations estimées à 6 000 MAD sur ma moto : faut-il un expert ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Sous quel délai l'expert appelle-t-il pour une voiture accidentée ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "Quels documents joindre au dossier de sinistre auto ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "Pour un vol de moto, quelle facture faut-il fournir ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  },
+  {
+   "question": "Changement de file et accrochage : qui paie ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "needs_clarification"
+  },
+  {
+   "question": "Le bris de glace donne-t-il du malus ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "needs_clarification"
+  },
+  {
+   "question": "Délai de versement de l'indemnité une fois le montant accepté ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "needs_clarification"
+  },
+  {
+   "question": "Qu'est-ce qu'un tiers identifié ?",
+   "correct_et_cite": true,
+   "passage_dans_top5": true,
+   "statut": "answered"
+  },
+  {
+   "question": "L'autre conducteur ne veut pas signer le constat, je fais quoi ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "needs_clarification"
+  },
+  {
+   "question": "Course sur circuit avec ma voiture : l'accident est-il assuré ?",
+   "correct_et_cite": false,
+   "passage_dans_top5": false,
+   "statut": "answered"
+  }
+ ]
+}

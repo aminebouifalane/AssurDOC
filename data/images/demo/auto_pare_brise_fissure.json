@@ -1,0 +1,7 @@
+{
+  "family": "auto",
+  "element": "pare-brise",
+  "damage": "fissure en étoile d'environ 15 cm sur le pare-brise",
+  "readable": true,
+  "note": "Annotation de démonstration (vérité terrain) — utilisée par le VLM lite."
+}
